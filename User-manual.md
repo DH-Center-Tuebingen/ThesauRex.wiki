@@ -1,6 +1,6 @@
 ## Installation
 
-see [[https://github.com/eScienceCenter/ThesauRex/blob/master/INSTALL.md | Installation instructions]]
+see [Installation instructions](https://github.com/eScienceCenter/ThesauRex/blob/master/INSTALL.md)
 
 ## Operation
 
